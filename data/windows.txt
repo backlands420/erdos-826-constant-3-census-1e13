@@ -1,0 +1,4 @@
+window [100000000001, 101000000000]: sieve-without-lemma 84 numbers pass k<=20, census 84: SAME
+window [1000000000001, 1001000000000]: sieve-without-lemma 30 numbers pass k<=20, census 30: SAME
+window [5000000000001, 5001000000000]: sieve-without-lemma 16 numbers pass k<=20, census 16: SAME
+window [9999000000001, 10000000000000]: sieve-without-lemma 13 numbers pass k<=20, census 13: SAME
